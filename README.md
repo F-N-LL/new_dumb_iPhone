@@ -8,6 +8,19 @@ One USB cable, Linux. Two levels:
 | **LightHome** (jailbreak) | Black screen, big clock, date, a text list: Phone, Messages, Camera, Directions, Music, Podcasts, Tools (Photos, Alarm, Calendar, Notes, Voice memo, Calculator, Web, Settings) | `./deploy.sh` |
 | **Dumb profile** (no jailbreak) | Normal iOS icons, but only the Light Phone set; everything else hidden | `./install.sh` |
 
+## At a glance
+
+```mermaid
+flowchart TD
+  PC["Linux computer + USB cable"] --> DM["./dumbify.sh"]
+  DM --> JB["Jailbreak + OpenSSH<br/>the only two steps on the phone"]
+  JB --> UT["untether + Substrate<br/>installed over SSH"]
+  UT --> LH["LightHome<br/>black screen, clock, text list"]
+  PC --> IN["./install.sh<br/>no jailbreak"]
+  IN --> PR["Dumb profile<br/>only the Light Phone apps visible"]
+  WA["wabridge · Go<br/>computer or spare Android at home"] <-->|"WhatsApp chat page"| LH
+```
+
 ## Quick start
 
 ```
